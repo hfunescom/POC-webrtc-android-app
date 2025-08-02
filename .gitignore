@@ -1,0 +1,12 @@
+# Flutter/Dart/Pub related
+.dart_tool/
+.packages
+.pub/
+build/
+# Android Studio
+*.iml
+.idea/
+# Visual Studio Code
+.vscode/
+# Others
+flutter_*.png
